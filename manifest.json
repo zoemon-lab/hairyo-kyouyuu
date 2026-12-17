@@ -1,0 +1,27 @@
+{
+  "name": "ハイリョキョウユウ｜生徒ごとの配慮の共有",
+  "short_name": "ハイリョキョウユウ",
+  "description": "座席・試験時間の延長・拡大プリント・ルビ・別室など、生徒ごとの配慮を教科担任で共有します。組をえらぶと、その授業で気をつけることだけが出ます。テストの日は、延長した終わりの時刻、別室の人数、拡大やルビつきの印刷枚数を自動で計算。PINで暗号",
+  "id": "/hairyo-kyouyuu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
